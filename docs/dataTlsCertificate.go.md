@@ -4,7 +4,9 @@
 
 ### DataTlsCertificate <a name="DataTlsCertificate" id="@cdktn/provider-tls.dataTlsCertificate.DataTlsCertificate"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/tls/4.4.2/docs/data-sources/certificate tls_certificate}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/tls/4.4.2/docs/data-sources/certificate | tls_certificate}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-tls.dataTlsCertificate.DataTlsCertificate.Initializer"></a>
 
@@ -443,7 +445,7 @@ The construct id used in the generated config for the DataTlsCertificate to impo
 
 The id of the existing DataTlsCertificate that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/tls/4.4.2/docs/data-sources/certificate#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/tls/4.4.2/docs/data-sources/certificate#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -835,7 +837,7 @@ Content *string
 
 The content of the certificate in [PEM (RFC 1421)](https://datatracker.ietf.org/doc/html/rfc1421) format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/tls/4.4.2/docs/data-sources/certificate#content DataTlsCertificate#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/tls/4.4.2/docs/data-sources/certificate#content | DataTlsCertificate#content}
 
 ---
 
@@ -851,7 +853,7 @@ URL of the endpoint to get the certificates from.
 
 Accepted schemes are: `https`, `tls`. For scheme `https://` it will use the HTTP protocol and apply the `proxy` configuration of the provider, if set. For scheme `tls://` it will instead use a secure TCP socket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/tls/4.4.2/docs/data-sources/certificate#url DataTlsCertificate#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/tls/4.4.2/docs/data-sources/certificate#url | DataTlsCertificate#url}
 
 ---
 
@@ -865,13 +867,15 @@ VerifyChain interface{}
 
 Whether to verify the certificate chain while parsing it or not (default: `true`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/tls/4.4.2/docs/data-sources/certificate#verify_chain DataTlsCertificate#verify_chain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/tls/4.4.2/docs/data-sources/certificate#verify_chain | DataTlsCertificate#verify_chain}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataTlsCertificateCertificatesList <a name="DataTlsCertificateCertificatesList" id="@cdktn/provider-tls.dataTlsCertificate.DataTlsCertificateCertificatesList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-tls.dataTlsCertificate.DataTlsCertificateCertificatesList.Initializer"></a>
 
@@ -1021,6 +1025,8 @@ func Fqn() *string
 
 
 ### DataTlsCertificateCertificatesOutputReference <a name="DataTlsCertificateCertificatesOutputReference" id="@cdktn/provider-tls.dataTlsCertificate.DataTlsCertificateCertificatesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-tls.dataTlsCertificate.DataTlsCertificateCertificatesOutputReference.Initializer"></a>
 
